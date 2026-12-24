@@ -4,7 +4,7 @@ I study computational mathematics at UC Riverside. I’m interested in how the d
 
 - **Interests** · Data engineering, machine learning, and software engineering
 - **Languages** · Python and C++
-- **Currently exploring** · How to compare customer ratings when one order can have multiple reviews
+- **Currently exploring** · Machine Learning
 
 ## Selected projects
 
